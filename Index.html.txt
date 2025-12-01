@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Happy Birthday Lakshana ❤️</title>
+<style>
+body {
+margin: 0;
+padding: 0;
+font-family: "Poppins", sans-serif;
+background: #ffdde8;
+overflow-x: hidden;
+}
+.header {
+text-align: center;
+padding: 40px 20px;
+}
+h1 {
+color: #ff3e7f;
+font-size: 2.5rem;
+}
+.heart-bg {
+position: fixed;
+top: 0;
+left: 0;
+width: 100%;
+height: 100%;
+pointer-events: none;
+background-image: url('https://i.imgur.com/0ZfR1V0.png');
+opacity: 0.15;
+background-size: contain;
+}
+.card {
+max-width: 600px;
+background: white;
+margin: auto;
+padding: 25px;
+border-radius: 20px;
+box-shadow: 0 0 20px rgba(255, 100, 150, 0.3);
+text-align: center;
+}
+.cutie {
+font-size: 1.3rem;
+font-weight: bold;
+color: #ff3e7f;
+}
+.msg {
+margin-top: 15px;
+line-height: 1.7;
+color: #444;
+}
+.cute-gif {
+width: 180px;
+border-radius: 20px;
+margin: 20px 0;
+}
+.footer {
+text-align: center;
+margin: 40px 0;
+font-size: 1.1rem;
+color: #ff3e7f;
+font-weight: bold;
+}
+@keyframes floatHearts {
+0% { transform: translateY(0) scale(1); opacity: 1; }
+100% { transform: translateY(-150px) scale(1.4); opacity: 0; }
+}
+.floating-heart {
+position: fixed;
+bottom: -20px;
+color: #ff4f8b;
+font-size: 25px;
+animation: floatHearts 4s linear infinite;
+pointer-events: none;
+}
+</style>
+<style>
+.intro {
+height: 100vh;
+display: flex;
+flex-direction: column;
+align-items: center;
+justify-content: center;
+background: linear-gradient(135deg, #ff9bb8, #ffd6e8);
+text-align: center;
+padding: 20px;
+}
+.intro h2 {
+color: #fff;
+font-size: 2rem;
+margin-bottom: 20px;
+}
+.btn-open {
+background: #ff3e7f;
+color: #fff;
+padding: 12px 25px;
+border-radius: 30px;
+font-size: 1.1rem;
+border: none;
+cursor: pointer;
+transition: 0.3s;
+}
+.btn-open:hover {
+transform: scale(1.07);
+background: #ff1663;
+}
+#mainContent {
+display: none;
+}
+</style>
+</head>
+<body>
+
+<div class="intro" id="introPage">
+<h2>Hey Cutie ❤️<br>Your Surprise Awaits 😘</h2>
+<button class="btn-open" onclick="openSurprise()">Open Surprise 🎁</button>
+</div>
+
+<script>
+function openSurprise() {
+document.getElementById("introPage").style.display = "none";
+document.getElementById("mainContent").style.display = "block";
+}
+</script>
+
+<div id="mainContent">
+
+<div class="heart-bg"></div>
+
+<div class="header">
+<h1>Happy Birthday Lakshana ❤️</h1>
+</div>
+
+<div class="card">
+<img class="cute-gif" src="https://i.imgur.com/0HcA0Vb.gif" alt="cute cartoon" />
+<div class="cutie">Cutie ❤️ Lakshana</div>
+
+<p class="msg">
+Namma journey 12th std la start aana love…<br>
+Ippo varikkum 2 years ah 😍<br><br>
+Long distance irundhalum, sanda irundhalum,<br>
+misunderstanding irundhalum…<br>
+adhellam ippo sweet memories ah maariduchu ❤️<br><br>
+En life la oru precious gift-na,<br>
+adhu nee dhaan Lakshana ❤️<br>
+Enoda one & only person…<br>
+enna analum unna miss panna mudiyadhu 😘💗
+</p>
+</div>
+
+<div class="footer">
+Always Yours ❤️
+</div>
+
+</div>
+<script>
+function createHeart() {
+const heart = document.createElement("div");
+heart.classList.add("floating-heart");
+heart.innerHTML = "❤️";
+heart.style.left = Math.random() * 100 + "vw";
+heart.style.animationDuration = (3 + Math.random() * 2) + "s";
+document.body.appendChild(heart);
+setTimeout(() => heart.remove(), 5000);
+}
+setInterval(createHeart, 500);
+</script>
+</body>
+</html>
